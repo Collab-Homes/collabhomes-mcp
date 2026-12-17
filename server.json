@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "br.com.collabhomes/catalog",
+  "title": "CollabHomes Brazil Data",
+  "description": "Find Brazilian real estate, census and crop APIs. Free MCP discovery, paid x402 reports.",
+  "version": "1.0.0",
+  "websiteUrl": "https://api.collabhomes.com.br/developers",
+  "repository": {
+    "url": "https://github.com/Collab-Homes/collabhomes-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://collabhomes.com.br/brand/v1/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.collabhomes.com.br/mcp"
+    }
+  ]
+}
