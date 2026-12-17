@@ -1,6 +1,6 @@
 # CollabHomes · Dados brasileiros para agentes de IA
 
-[English](README.md) · [70 produtos e preços](https://api.collabhomes.com.br/products) · [Guia de integração](https://api.collabhomes.com.br/developers) · [OpenAPI](https://api.collabhomes.com.br/openapi.json)
+[English](README.md) · [70 produtos e preços](https://api.collabhomes.com.br/products) · [Guia de integração](https://api.collabhomes.com.br/developers) · [OpenAPI](https://api.collabhomes.com.br/openapi.json) · [Registro oficial MCP](https://registry.modelcontextprotocol.io/v0.1/servers/br.com.collabhomes%2Fcatalog/versions/latest)
 
 O catálogo MCP permite descobrir **gratuitamente** quais relatórios estão disponíveis e quanto custam. A compra de um relatório é uma chamada separada à API HTTP x402, com USDC na rede Base.
 

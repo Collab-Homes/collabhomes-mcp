@@ -1,6 +1,6 @@
 # CollabHomes · Brazilian data for AI agents
 
-[Português](README.pt-BR.md) · [Browse 70 APIs](https://api.collabhomes.com.br/products) · [Developer guide](https://api.collabhomes.com.br/developers) · [OpenAPI](https://api.collabhomes.com.br/openapi.json)
+[Português](README.pt-BR.md) · [Browse 70 APIs](https://api.collabhomes.com.br/products) · [Developer guide](https://api.collabhomes.com.br/developers) · [OpenAPI](https://api.collabhomes.com.br/openapi.json) · [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/br.com.collabhomes%2Fcatalog/versions/latest)
 
 Find a Brazilian municipality by IBGE code, check its crop production or compare property asking prices in Sorriso, Mato Grosso. **Discovery is free.** The remote MCP server returns product details, prices and request examples. Full reports are separate HTTP x402 requests paid in USDC on Base.
 
